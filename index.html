@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Void test page</title>
+  <style>
+    body { font-family: system-ui, sans-serif; display: grid; place-items: center; min-height: 100vh; margin: 0;
+           background: linear-gradient(135deg, #1e1b4b, #4c1d95); color: #fff; }
+    .card { background: rgba(255,255,255,.1); padding: 2rem 3rem; border-radius: 16px; text-align: center; }
+    button { font-size: 1rem; padding: .6rem 1.2rem; border: 0; border-radius: 8px; background: #a78bfa; color: #1e1b4b; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hello from Void 👋</h1>
+    <p>If you can see this, previews render.</p>
+    <button id="btn">Clicked 0 times</button>
+  </div>
+  <script>
+    let n = 0;
+    document.getElementById('btn').onclick = e => e.target.textContent = `Clicked ${++n} times`;
+  </script>
+</body>
+</html>
